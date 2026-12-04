@@ -1,0 +1,27 @@
+{
+  "nome": "Campo Limpo <-> Centro (Rua da Cantareira, 361)",
+  "fuso_horario": "America/Sao_Paulo",
+  "duracao_minutos": 50,
+  "modelos": ["gfs", "icon"],
+  "pontos": [
+    {"nome": "Campo Limpo", "lat": -23.639, "lon": -46.759, "minutos_desde_campo_limpo": 0},
+    {"nome": "Meio do caminho (Morumbi)", "lat": -23.610, "lon": -46.729, "minutos_desde_campo_limpo": 12},
+    {"nome": "Marginal Pinheiros", "lat": -23.585, "lon": -46.698, "minutos_desde_campo_limpo": 22},
+    {"nome": "Paulista", "lat": -23.561, "lon": -46.656, "minutos_desde_campo_limpo": 35},
+    {"nome": "Centro (Rua da Cantareira, 361)", "lat": -23.542, "lon": -46.630, "minutos_desde_campo_limpo": 50}
+  ],
+  "limites": {
+    "chuva_amarela_mm_h": 0.2,
+    "chuva_vermelha_mm_h": 2.5,
+    "rajada_amarela_km_h": 30,
+    "rajada_vermelha_km_h": 45
+  },
+  "janela": {
+    "passo_minutos": 30,
+    "ultimo_horario": "22:00"
+  },
+  "mapa": {
+    "camada": "radar",
+    "zoom": 11
+  }
+}
